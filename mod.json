@@ -1,23 +1,26 @@
 {
-    "geode": "6.1.0",
-    "gd": {
-        "android": "2.2091"
-    },
-    "resources": {
-        "spritesheets": {
-            "IconSheet": [
-                "resources/icon/*.png"
-            ]
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"resources": {
+		"spritesheets": {
+			"IconSheet": [
+				"resources/icon/*.png"
+			]
+		}
+	},
+	"dependencies": {
+		"geode.node-ids": {
+            "version": ">=v1.24.0-beta"
         }
-    },
-    "dependencies": {
-        "geode.node-ids": {
-            "version": ">=v1.24.1"
-        }
-    },
-    "id": "itzkiba.arcturanplus",
-    "name": "Arcturan+",
-    "version": "v1.0.4",
-    "developer": "ItzKiba",
-    "description": "Progress saving mod for Arcturan."
+	},
+	"id": "itzkiba.arcturanplus",
+	"name": "Arcturan+",
+	"version": "v1.0.4",
+	"developer": "ItzKiba",
+	"description": "Progress saving mod for Arcturan."
 }
